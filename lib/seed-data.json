@@ -1,0 +1,2305 @@
+{
+    "products": [
+        {
+            "id_product": 1,
+            "nama_produk": "Kemeja Oxford Lengan Panjang",
+            "kategori": "Atasan",
+            "deskripsi": "Kemeja oxford lengan panjang berbahan katun tebal dengan kerah button-down. Rapi untuk kuliah, kerja, maupun acara formal.",
+            "harga": 189000,
+            "gambar": "/assets/img/products/kemeja-oxford.jpg"
+        },
+        {
+            "id_product": 2,
+            "nama_produk": "Kaos Katun Essential",
+            "kategori": "Atasan",
+            "deskripsi": "Kaos lengan pendek berbahan katun combed yang adem dan nyaman untuk pemakaian sehari-hari.",
+            "harga": 99000,
+            "gambar": "/assets/img/products/kaos-katun.jpg"
+        },
+        {
+            "id_product": 3,
+            "nama_produk": "Blouse Kerah Polos",
+            "kategori": "Atasan",
+            "deskripsi": "Blouse lengan panjang dengan kerah klasik dan potongan longgar. Cocok dipadukan dengan rok atau celana bahan.",
+            "harga": 159000,
+            "gambar": "/assets/img/products/blouse-kerah.jpg"
+        },
+        {
+            "id_product": 4,
+            "nama_produk": "Sweater Rajut Crewneck",
+            "kategori": "Atasan",
+            "deskripsi": "Sweater rajut crewneck bertekstur lembut, cocok untuk cuaca sejuk atau tampilan kasual yang rapi.",
+            "harga": 229000,
+            "gambar": "/assets/img/products/sweater-rajut.jpg"
+        },
+        {
+            "id_product": 6,
+            "nama_produk": "Celana Chino Slim",
+            "kategori": "Bawahan",
+            "deskripsi": "Celana chino potongan slim dengan bahan twill stretch. Pas untuk gaya kasual maupun semi-formal.",
+            "harga": 219000,
+            "gambar": "/assets/img/products/chino-slim.jpg"
+        },
+        {
+            "id_product": 7,
+            "nama_produk": "Celana Bahan Pleated",
+            "kategori": "Bawahan",
+            "deskripsi": "Celana bahan dengan lipatan pleated di bagian depan, nyaman untuk aktivitas kerja dan acara formal.",
+            "harga": 249000,
+            "gambar": "/assets/img/products/celana-bahan.jpg"
+        },
+        {
+            "id_product": 11,
+            "nama_produk": "Blazer Single Button",
+            "kategori": "Outer",
+            "deskripsi": "Blazer satu kancing dengan potongan rapi dan lapisan dalam yang nyaman untuk bekerja atau acara formal.",
+            "harga": 399000,
+            "gambar": "/assets/img/products/blazer.jpg"
+        },
+        {
+            "id_product": 21,
+            "nama_produk": "Tote Bag Kanvas",
+            "kategori": "Tas",
+            "deskripsi": "Tote bag kanvas berukuran sedang dengan tali panjang, muat buku, laptop kecil, dan barang harian.",
+            "harga": 139000,
+            "gambar": "/assets/img/products/tote-bag.jpg"
+        },
+        {
+            "id_product": 23,
+            "nama_produk": "Backpack Urban",
+            "kategori": "Tas",
+            "deskripsi": "Ransel dengan kompartemen laptop dan tali bahu berbusa, cocok untuk kuliah dan mobilitas harian.",
+            "harga": 299000,
+            "gambar": "/assets/img/products/backpack.jpg"
+        }
+    ],
+    "stores": [
+        {
+            "id_store": 1,
+            "nama_toko": "Toko Senayan",
+            "lokasi": "Jakarta Pusat"
+        },
+        {
+            "id_store": 2,
+            "nama_toko": "Toko Braga",
+            "lokasi": "Bandung"
+        },
+        {
+            "id_store": 3,
+            "nama_toko": "Toko Malioboro",
+            "lokasi": "Yogyakarta"
+        }
+    ],
+    "product_variants": [
+        {
+            "id_variant": 1,
+            "id_product": 1,
+            "warna": "Putih",
+            "ukuran": "S"
+        },
+        {
+            "id_variant": 2,
+            "id_product": 1,
+            "warna": "Putih",
+            "ukuran": "M"
+        },
+        {
+            "id_variant": 3,
+            "id_product": 1,
+            "warna": "Putih",
+            "ukuran": "L"
+        },
+        {
+            "id_variant": 4,
+            "id_product": 1,
+            "warna": "Putih",
+            "ukuran": "XL"
+        },
+        {
+            "id_variant": 5,
+            "id_product": 1,
+            "warna": "Biru Muda",
+            "ukuran": "S"
+        },
+        {
+            "id_variant": 6,
+            "id_product": 1,
+            "warna": "Biru Muda",
+            "ukuran": "M"
+        },
+        {
+            "id_variant": 7,
+            "id_product": 1,
+            "warna": "Biru Muda",
+            "ukuran": "L"
+        },
+        {
+            "id_variant": 8,
+            "id_product": 1,
+            "warna": "Biru Muda",
+            "ukuran": "XL"
+        },
+        {
+            "id_variant": 9,
+            "id_product": 1,
+            "warna": "Krem",
+            "ukuran": "S"
+        },
+        {
+            "id_variant": 10,
+            "id_product": 1,
+            "warna": "Krem",
+            "ukuran": "M"
+        },
+        {
+            "id_variant": 11,
+            "id_product": 1,
+            "warna": "Krem",
+            "ukuran": "L"
+        },
+        {
+            "id_variant": 12,
+            "id_product": 1,
+            "warna": "Krem",
+            "ukuran": "XL"
+        },
+        {
+            "id_variant": 13,
+            "id_product": 2,
+            "warna": "Putih",
+            "ukuran": "S"
+        },
+        {
+            "id_variant": 14,
+            "id_product": 2,
+            "warna": "Putih",
+            "ukuran": "M"
+        },
+        {
+            "id_variant": 15,
+            "id_product": 2,
+            "warna": "Putih",
+            "ukuran": "L"
+        },
+        {
+            "id_variant": 16,
+            "id_product": 2,
+            "warna": "Putih",
+            "ukuran": "XL"
+        },
+        {
+            "id_variant": 17,
+            "id_product": 2,
+            "warna": "Hitam",
+            "ukuran": "S"
+        },
+        {
+            "id_variant": 18,
+            "id_product": 2,
+            "warna": "Hitam",
+            "ukuran": "M"
+        },
+        {
+            "id_variant": 19,
+            "id_product": 2,
+            "warna": "Hitam",
+            "ukuran": "L"
+        },
+        {
+            "id_variant": 20,
+            "id_product": 2,
+            "warna": "Hitam",
+            "ukuran": "XL"
+        },
+        {
+            "id_variant": 21,
+            "id_product": 2,
+            "warna": "Navy",
+            "ukuran": "S"
+        },
+        {
+            "id_variant": 22,
+            "id_product": 2,
+            "warna": "Navy",
+            "ukuran": "M"
+        },
+        {
+            "id_variant": 23,
+            "id_product": 2,
+            "warna": "Navy",
+            "ukuran": "L"
+        },
+        {
+            "id_variant": 24,
+            "id_product": 2,
+            "warna": "Navy",
+            "ukuran": "XL"
+        },
+        {
+            "id_variant": 25,
+            "id_product": 2,
+            "warna": "Hijau Sage",
+            "ukuran": "S"
+        },
+        {
+            "id_variant": 26,
+            "id_product": 2,
+            "warna": "Hijau Sage",
+            "ukuran": "M"
+        },
+        {
+            "id_variant": 27,
+            "id_product": 2,
+            "warna": "Hijau Sage",
+            "ukuran": "L"
+        },
+        {
+            "id_variant": 28,
+            "id_product": 2,
+            "warna": "Hijau Sage",
+            "ukuran": "XL"
+        },
+        {
+            "id_variant": 29,
+            "id_product": 3,
+            "warna": "Putih",
+            "ukuran": "S"
+        },
+        {
+            "id_variant": 30,
+            "id_product": 3,
+            "warna": "Putih",
+            "ukuran": "M"
+        },
+        {
+            "id_variant": 31,
+            "id_product": 3,
+            "warna": "Putih",
+            "ukuran": "L"
+        },
+        {
+            "id_variant": 32,
+            "id_product": 3,
+            "warna": "Krem",
+            "ukuran": "S"
+        },
+        {
+            "id_variant": 33,
+            "id_product": 3,
+            "warna": "Krem",
+            "ukuran": "M"
+        },
+        {
+            "id_variant": 34,
+            "id_product": 3,
+            "warna": "Krem",
+            "ukuran": "L"
+        },
+        {
+            "id_variant": 35,
+            "id_product": 3,
+            "warna": "Merah Bata",
+            "ukuran": "S"
+        },
+        {
+            "id_variant": 36,
+            "id_product": 3,
+            "warna": "Merah Bata",
+            "ukuran": "M"
+        },
+        {
+            "id_variant": 37,
+            "id_product": 3,
+            "warna": "Merah Bata",
+            "ukuran": "L"
+        },
+        {
+            "id_variant": 38,
+            "id_product": 4,
+            "warna": "Krem",
+            "ukuran": "M"
+        },
+        {
+            "id_variant": 39,
+            "id_product": 4,
+            "warna": "Krem",
+            "ukuran": "L"
+        },
+        {
+            "id_variant": 40,
+            "id_product": 4,
+            "warna": "Krem",
+            "ukuran": "XL"
+        },
+        {
+            "id_variant": 41,
+            "id_product": 4,
+            "warna": "Navy",
+            "ukuran": "M"
+        },
+        {
+            "id_variant": 42,
+            "id_product": 4,
+            "warna": "Navy",
+            "ukuran": "L"
+        },
+        {
+            "id_variant": 43,
+            "id_product": 4,
+            "warna": "Navy",
+            "ukuran": "XL"
+        },
+        {
+            "id_variant": 44,
+            "id_product": 4,
+            "warna": "Abu-abu",
+            "ukuran": "M"
+        },
+        {
+            "id_variant": 45,
+            "id_product": 4,
+            "warna": "Abu-abu",
+            "ukuran": "L"
+        },
+        {
+            "id_variant": 46,
+            "id_product": 4,
+            "warna": "Abu-abu",
+            "ukuran": "XL"
+        },
+        {
+            "id_variant": 59,
+            "id_product": 6,
+            "warna": "Krem",
+            "ukuran": "30"
+        },
+        {
+            "id_variant": 60,
+            "id_product": 6,
+            "warna": "Krem",
+            "ukuran": "32"
+        },
+        {
+            "id_variant": 61,
+            "id_product": 6,
+            "warna": "Krem",
+            "ukuran": "34"
+        },
+        {
+            "id_variant": 62,
+            "id_product": 6,
+            "warna": "Krem",
+            "ukuran": "36"
+        },
+        {
+            "id_variant": 63,
+            "id_product": 6,
+            "warna": "Navy",
+            "ukuran": "30"
+        },
+        {
+            "id_variant": 64,
+            "id_product": 6,
+            "warna": "Navy",
+            "ukuran": "32"
+        },
+        {
+            "id_variant": 65,
+            "id_product": 6,
+            "warna": "Navy",
+            "ukuran": "34"
+        },
+        {
+            "id_variant": 66,
+            "id_product": 6,
+            "warna": "Navy",
+            "ukuran": "36"
+        },
+        {
+            "id_variant": 67,
+            "id_product": 6,
+            "warna": "Hitam",
+            "ukuran": "30"
+        },
+        {
+            "id_variant": 68,
+            "id_product": 6,
+            "warna": "Hitam",
+            "ukuran": "32"
+        },
+        {
+            "id_variant": 69,
+            "id_product": 6,
+            "warna": "Hitam",
+            "ukuran": "34"
+        },
+        {
+            "id_variant": 70,
+            "id_product": 6,
+            "warna": "Hitam",
+            "ukuran": "36"
+        },
+        {
+            "id_variant": 71,
+            "id_product": 6,
+            "warna": "Cokelat",
+            "ukuran": "30"
+        },
+        {
+            "id_variant": 72,
+            "id_product": 6,
+            "warna": "Cokelat",
+            "ukuran": "32"
+        },
+        {
+            "id_variant": 73,
+            "id_product": 6,
+            "warna": "Cokelat",
+            "ukuran": "34"
+        },
+        {
+            "id_variant": 74,
+            "id_product": 6,
+            "warna": "Cokelat",
+            "ukuran": "36"
+        },
+        {
+            "id_variant": 75,
+            "id_product": 7,
+            "warna": "Hitam",
+            "ukuran": "30"
+        },
+        {
+            "id_variant": 76,
+            "id_product": 7,
+            "warna": "Hitam",
+            "ukuran": "32"
+        },
+        {
+            "id_variant": 77,
+            "id_product": 7,
+            "warna": "Hitam",
+            "ukuran": "34"
+        },
+        {
+            "id_variant": 78,
+            "id_product": 7,
+            "warna": "Hitam",
+            "ukuran": "36"
+        },
+        {
+            "id_variant": 79,
+            "id_product": 7,
+            "warna": "Abu-abu",
+            "ukuran": "30"
+        },
+        {
+            "id_variant": 80,
+            "id_product": 7,
+            "warna": "Abu-abu",
+            "ukuran": "32"
+        },
+        {
+            "id_variant": 81,
+            "id_product": 7,
+            "warna": "Abu-abu",
+            "ukuran": "34"
+        },
+        {
+            "id_variant": 82,
+            "id_product": 7,
+            "warna": "Abu-abu",
+            "ukuran": "36"
+        },
+        {
+            "id_variant": 83,
+            "id_product": 7,
+            "warna": "Navy",
+            "ukuran": "30"
+        },
+        {
+            "id_variant": 84,
+            "id_product": 7,
+            "warna": "Navy",
+            "ukuran": "32"
+        },
+        {
+            "id_variant": 85,
+            "id_product": 7,
+            "warna": "Navy",
+            "ukuran": "34"
+        },
+        {
+            "id_variant": 86,
+            "id_product": 7,
+            "warna": "Navy",
+            "ukuran": "36"
+        },
+        {
+            "id_variant": 116,
+            "id_product": 11,
+            "warna": "Hitam",
+            "ukuran": "S"
+        },
+        {
+            "id_variant": 117,
+            "id_product": 11,
+            "warna": "Hitam",
+            "ukuran": "M"
+        },
+        {
+            "id_variant": 118,
+            "id_product": 11,
+            "warna": "Hitam",
+            "ukuran": "L"
+        },
+        {
+            "id_variant": 119,
+            "id_product": 11,
+            "warna": "Hitam",
+            "ukuran": "XL"
+        },
+        {
+            "id_variant": 120,
+            "id_product": 11,
+            "warna": "Navy",
+            "ukuran": "S"
+        },
+        {
+            "id_variant": 121,
+            "id_product": 11,
+            "warna": "Navy",
+            "ukuran": "M"
+        },
+        {
+            "id_variant": 122,
+            "id_product": 11,
+            "warna": "Navy",
+            "ukuran": "L"
+        },
+        {
+            "id_variant": 123,
+            "id_product": 11,
+            "warna": "Navy",
+            "ukuran": "XL"
+        },
+        {
+            "id_variant": 124,
+            "id_product": 11,
+            "warna": "Abu-abu",
+            "ukuran": "S"
+        },
+        {
+            "id_variant": 125,
+            "id_product": 11,
+            "warna": "Abu-abu",
+            "ukuran": "M"
+        },
+        {
+            "id_variant": 126,
+            "id_product": 11,
+            "warna": "Abu-abu",
+            "ukuran": "L"
+        },
+        {
+            "id_variant": 127,
+            "id_product": 11,
+            "warna": "Abu-abu",
+            "ukuran": "XL"
+        },
+        {
+            "id_variant": 215,
+            "id_product": 21,
+            "warna": "Krem",
+            "ukuran": "All Size"
+        },
+        {
+            "id_variant": 216,
+            "id_product": 21,
+            "warna": "Hitam",
+            "ukuran": "All Size"
+        },
+        {
+            "id_variant": 217,
+            "id_product": 21,
+            "warna": "Navy",
+            "ukuran": "All Size"
+        },
+        {
+            "id_variant": 220,
+            "id_product": 23,
+            "warna": "Hitam",
+            "ukuran": "All Size"
+        },
+        {
+            "id_variant": 221,
+            "id_product": 23,
+            "warna": "Navy",
+            "ukuran": "All Size"
+        },
+        {
+            "id_variant": 222,
+            "id_product": 23,
+            "warna": "Abu-abu",
+            "ukuran": "All Size"
+        }
+    ],
+    "inventory": [
+        {
+            "id_inventory": 1,
+            "id_variant": 1,
+            "id_store": 1,
+            "jumlah_stok": 14
+        },
+        {
+            "id_inventory": 2,
+            "id_variant": 1,
+            "id_store": 2,
+            "jumlah_stok": 9
+        },
+        {
+            "id_inventory": 3,
+            "id_variant": 1,
+            "id_store": 3,
+            "jumlah_stok": 7
+        },
+        {
+            "id_inventory": 4,
+            "id_variant": 2,
+            "id_store": 1,
+            "jumlah_stok": 8
+        },
+        {
+            "id_inventory": 5,
+            "id_variant": 2,
+            "id_store": 2,
+            "jumlah_stok": 4
+        },
+        {
+            "id_inventory": 6,
+            "id_variant": 2,
+            "id_store": 3,
+            "jumlah_stok": 6
+        },
+        {
+            "id_inventory": 7,
+            "id_variant": 3,
+            "id_store": 1,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 8,
+            "id_variant": 3,
+            "id_store": 2,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 9,
+            "id_variant": 3,
+            "id_store": 3,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 10,
+            "id_variant": 4,
+            "id_store": 1,
+            "jumlah_stok": 6
+        },
+        {
+            "id_inventory": 11,
+            "id_variant": 4,
+            "id_store": 2,
+            "jumlah_stok": 1
+        },
+        {
+            "id_inventory": 12,
+            "id_variant": 4,
+            "id_store": 3,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 13,
+            "id_variant": 5,
+            "id_store": 1,
+            "jumlah_stok": 5
+        },
+        {
+            "id_inventory": 14,
+            "id_variant": 5,
+            "id_store": 2,
+            "jumlah_stok": 7
+        },
+        {
+            "id_inventory": 15,
+            "id_variant": 5,
+            "id_store": 3,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 16,
+            "id_variant": 6,
+            "id_store": 1,
+            "jumlah_stok": 2
+        },
+        {
+            "id_inventory": 17,
+            "id_variant": 6,
+            "id_store": 2,
+            "jumlah_stok": 9
+        },
+        {
+            "id_inventory": 18,
+            "id_variant": 6,
+            "id_store": 3,
+            "jumlah_stok": 4
+        },
+        {
+            "id_inventory": 19,
+            "id_variant": 7,
+            "id_store": 1,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 20,
+            "id_variant": 7,
+            "id_store": 2,
+            "jumlah_stok": 3
+        },
+        {
+            "id_inventory": 21,
+            "id_variant": 7,
+            "id_store": 3,
+            "jumlah_stok": 6
+        },
+        {
+            "id_inventory": 22,
+            "id_variant": 8,
+            "id_store": 1,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 23,
+            "id_variant": 8,
+            "id_store": 2,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 24,
+            "id_variant": 8,
+            "id_store": 3,
+            "jumlah_stok": 1
+        },
+        {
+            "id_inventory": 25,
+            "id_variant": 9,
+            "id_store": 1,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 26,
+            "id_variant": 9,
+            "id_store": 2,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 27,
+            "id_variant": 9,
+            "id_store": 3,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 28,
+            "id_variant": 10,
+            "id_store": 1,
+            "jumlah_stok": 6
+        },
+        {
+            "id_inventory": 29,
+            "id_variant": 10,
+            "id_store": 2,
+            "jumlah_stok": 5
+        },
+        {
+            "id_inventory": 30,
+            "id_variant": 10,
+            "id_store": 3,
+            "jumlah_stok": 3
+        },
+        {
+            "id_inventory": 31,
+            "id_variant": 11,
+            "id_store": 1,
+            "jumlah_stok": 4
+        },
+        {
+            "id_inventory": 32,
+            "id_variant": 11,
+            "id_store": 2,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 33,
+            "id_variant": 11,
+            "id_store": 3,
+            "jumlah_stok": 7
+        },
+        {
+            "id_inventory": 34,
+            "id_variant": 12,
+            "id_store": 1,
+            "jumlah_stok": 2
+        },
+        {
+            "id_inventory": 35,
+            "id_variant": 12,
+            "id_store": 2,
+            "jumlah_stok": 1
+        },
+        {
+            "id_inventory": 36,
+            "id_variant": 12,
+            "id_store": 3,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 37,
+            "id_variant": 13,
+            "id_store": 1,
+            "jumlah_stok": 3
+        },
+        {
+            "id_inventory": 38,
+            "id_variant": 13,
+            "id_store": 2,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 39,
+            "id_variant": 13,
+            "id_store": 3,
+            "jumlah_stok": 8
+        },
+        {
+            "id_inventory": 40,
+            "id_variant": 14,
+            "id_store": 1,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 41,
+            "id_variant": 14,
+            "id_store": 2,
+            "jumlah_stok": 8
+        },
+        {
+            "id_inventory": 42,
+            "id_variant": 14,
+            "id_store": 3,
+            "jumlah_stok": 2
+        },
+        {
+            "id_inventory": 43,
+            "id_variant": 15,
+            "id_store": 1,
+            "jumlah_stok": 5
+        },
+        {
+            "id_inventory": 44,
+            "id_variant": 15,
+            "id_store": 2,
+            "jumlah_stok": 12
+        },
+        {
+            "id_inventory": 45,
+            "id_variant": 15,
+            "id_store": 3,
+            "jumlah_stok": 10
+        },
+        {
+            "id_inventory": 46,
+            "id_variant": 16,
+            "id_store": 1,
+            "jumlah_stok": 3
+        },
+        {
+            "id_inventory": 47,
+            "id_variant": 16,
+            "id_store": 2,
+            "jumlah_stok": 15
+        },
+        {
+            "id_inventory": 48,
+            "id_variant": 16,
+            "id_store": 3,
+            "jumlah_stok": 14
+        },
+        {
+            "id_inventory": 49,
+            "id_variant": 17,
+            "id_store": 1,
+            "jumlah_stok": 15
+        },
+        {
+            "id_inventory": 50,
+            "id_variant": 17,
+            "id_store": 2,
+            "jumlah_stok": 14
+        },
+        {
+            "id_inventory": 51,
+            "id_variant": 17,
+            "id_store": 3,
+            "jumlah_stok": 6
+        },
+        {
+            "id_inventory": 52,
+            "id_variant": 18,
+            "id_store": 1,
+            "jumlah_stok": 1
+        },
+        {
+            "id_inventory": 53,
+            "id_variant": 18,
+            "id_store": 2,
+            "jumlah_stok": 11
+        },
+        {
+            "id_inventory": 54,
+            "id_variant": 18,
+            "id_store": 3,
+            "jumlah_stok": 4
+        },
+        {
+            "id_inventory": 55,
+            "id_variant": 19,
+            "id_store": 1,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 56,
+            "id_variant": 19,
+            "id_store": 2,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 57,
+            "id_variant": 19,
+            "id_store": 3,
+            "jumlah_stok": 7
+        },
+        {
+            "id_inventory": 58,
+            "id_variant": 20,
+            "id_store": 1,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 59,
+            "id_variant": 20,
+            "id_store": 2,
+            "jumlah_stok": 9
+        },
+        {
+            "id_inventory": 60,
+            "id_variant": 20,
+            "id_store": 3,
+            "jumlah_stok": 2
+        },
+        {
+            "id_inventory": 61,
+            "id_variant": 21,
+            "id_store": 1,
+            "jumlah_stok": 9
+        },
+        {
+            "id_inventory": 62,
+            "id_variant": 21,
+            "id_store": 2,
+            "jumlah_stok": 2
+        },
+        {
+            "id_inventory": 63,
+            "id_variant": 21,
+            "id_store": 3,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 64,
+            "id_variant": 22,
+            "id_store": 1,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 65,
+            "id_variant": 22,
+            "id_store": 2,
+            "jumlah_stok": 8
+        },
+        {
+            "id_inventory": 66,
+            "id_variant": 22,
+            "id_store": 3,
+            "jumlah_stok": 5
+        },
+        {
+            "id_inventory": 67,
+            "id_variant": 23,
+            "id_store": 1,
+            "jumlah_stok": 8
+        },
+        {
+            "id_inventory": 68,
+            "id_variant": 23,
+            "id_store": 2,
+            "jumlah_stok": 2
+        },
+        {
+            "id_inventory": 69,
+            "id_variant": 23,
+            "id_store": 3,
+            "jumlah_stok": 3
+        },
+        {
+            "id_inventory": 70,
+            "id_variant": 24,
+            "id_store": 1,
+            "jumlah_stok": 12
+        },
+        {
+            "id_inventory": 71,
+            "id_variant": 24,
+            "id_store": 2,
+            "jumlah_stok": 10
+        },
+        {
+            "id_inventory": 72,
+            "id_variant": 24,
+            "id_store": 3,
+            "jumlah_stok": 6
+        },
+        {
+            "id_inventory": 73,
+            "id_variant": 25,
+            "id_store": 1,
+            "jumlah_stok": 10
+        },
+        {
+            "id_inventory": 74,
+            "id_variant": 25,
+            "id_store": 2,
+            "jumlah_stok": 6
+        },
+        {
+            "id_inventory": 75,
+            "id_variant": 25,
+            "id_store": 3,
+            "jumlah_stok": 1
+        },
+        {
+            "id_inventory": 76,
+            "id_variant": 26,
+            "id_store": 1,
+            "jumlah_stok": 14
+        },
+        {
+            "id_inventory": 77,
+            "id_variant": 26,
+            "id_store": 2,
+            "jumlah_stok": 6
+        },
+        {
+            "id_inventory": 78,
+            "id_variant": 26,
+            "id_store": 3,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 79,
+            "id_variant": 27,
+            "id_store": 1,
+            "jumlah_stok": 11
+        },
+        {
+            "id_inventory": 80,
+            "id_variant": 27,
+            "id_store": 2,
+            "jumlah_stok": 4
+        },
+        {
+            "id_inventory": 81,
+            "id_variant": 27,
+            "id_store": 3,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 82,
+            "id_variant": 28,
+            "id_store": 1,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 83,
+            "id_variant": 28,
+            "id_store": 2,
+            "jumlah_stok": 7
+        },
+        {
+            "id_inventory": 84,
+            "id_variant": 28,
+            "id_store": 3,
+            "jumlah_stok": 3
+        },
+        {
+            "id_inventory": 85,
+            "id_variant": 29,
+            "id_store": 1,
+            "jumlah_stok": 4
+        },
+        {
+            "id_inventory": 86,
+            "id_variant": 29,
+            "id_store": 2,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 87,
+            "id_variant": 29,
+            "id_store": 3,
+            "jumlah_stok": 9
+        },
+        {
+            "id_inventory": 88,
+            "id_variant": 30,
+            "id_store": 1,
+            "jumlah_stok": 7
+        },
+        {
+            "id_inventory": 89,
+            "id_variant": 30,
+            "id_store": 2,
+            "jumlah_stok": 3
+        },
+        {
+            "id_inventory": 90,
+            "id_variant": 30,
+            "id_store": 3,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 91,
+            "id_variant": 31,
+            "id_store": 1,
+            "jumlah_stok": 2
+        },
+        {
+            "id_inventory": 92,
+            "id_variant": 31,
+            "id_store": 2,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 93,
+            "id_variant": 31,
+            "id_store": 3,
+            "jumlah_stok": 8
+        },
+        {
+            "id_inventory": 94,
+            "id_variant": 32,
+            "id_store": 1,
+            "jumlah_stok": 5
+        },
+        {
+            "id_inventory": 95,
+            "id_variant": 32,
+            "id_store": 2,
+            "jumlah_stok": 12
+        },
+        {
+            "id_inventory": 96,
+            "id_variant": 32,
+            "id_store": 3,
+            "jumlah_stok": 10
+        },
+        {
+            "id_inventory": 97,
+            "id_variant": 33,
+            "id_store": 1,
+            "jumlah_stok": 3
+        },
+        {
+            "id_inventory": 98,
+            "id_variant": 33,
+            "id_store": 2,
+            "jumlah_stok": 15
+        },
+        {
+            "id_inventory": 99,
+            "id_variant": 33,
+            "id_store": 3,
+            "jumlah_stok": 14
+        },
+        {
+            "id_inventory": 100,
+            "id_variant": 34,
+            "id_store": 1,
+            "jumlah_stok": 6
+        },
+        {
+            "id_inventory": 101,
+            "id_variant": 34,
+            "id_store": 2,
+            "jumlah_stok": 1
+        },
+        {
+            "id_inventory": 102,
+            "id_variant": 34,
+            "id_store": 3,
+            "jumlah_stok": 11
+        },
+        {
+            "id_inventory": 103,
+            "id_variant": 35,
+            "id_store": 1,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 104,
+            "id_variant": 35,
+            "id_store": 2,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 105,
+            "id_variant": 35,
+            "id_store": 3,
+            "jumlah_stok": 7
+        },
+        {
+            "id_inventory": 106,
+            "id_variant": 36,
+            "id_store": 1,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 107,
+            "id_variant": 36,
+            "id_store": 2,
+            "jumlah_stok": 9
+        },
+        {
+            "id_inventory": 108,
+            "id_variant": 36,
+            "id_store": 3,
+            "jumlah_stok": 2
+        },
+        {
+            "id_inventory": 109,
+            "id_variant": 37,
+            "id_store": 1,
+            "jumlah_stok": 3
+        },
+        {
+            "id_inventory": 110,
+            "id_variant": 37,
+            "id_store": 2,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 111,
+            "id_variant": 37,
+            "id_store": 3,
+            "jumlah_stok": 8
+        },
+        {
+            "id_inventory": 112,
+            "id_variant": 38,
+            "id_store": 1,
+            "jumlah_stok": 14
+        },
+        {
+            "id_inventory": 113,
+            "id_variant": 38,
+            "id_store": 2,
+            "jumlah_stok": 6
+        },
+        {
+            "id_inventory": 114,
+            "id_variant": 38,
+            "id_store": 3,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 115,
+            "id_variant": 39,
+            "id_store": 1,
+            "jumlah_stok": 11
+        },
+        {
+            "id_inventory": 116,
+            "id_variant": 39,
+            "id_store": 2,
+            "jumlah_stok": 4
+        },
+        {
+            "id_inventory": 117,
+            "id_variant": 39,
+            "id_store": 3,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 118,
+            "id_variant": 40,
+            "id_store": 1,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 119,
+            "id_variant": 40,
+            "id_store": 2,
+            "jumlah_stok": 7
+        },
+        {
+            "id_inventory": 120,
+            "id_variant": 40,
+            "id_store": 3,
+            "jumlah_stok": 3
+        },
+        {
+            "id_inventory": 121,
+            "id_variant": 41,
+            "id_store": 1,
+            "jumlah_stok": 2
+        },
+        {
+            "id_inventory": 122,
+            "id_variant": 41,
+            "id_store": 2,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 123,
+            "id_variant": 41,
+            "id_store": 3,
+            "jumlah_stok": 8
+        },
+        {
+            "id_inventory": 124,
+            "id_variant": 42,
+            "id_store": 1,
+            "jumlah_stok": 8
+        },
+        {
+            "id_inventory": 125,
+            "id_variant": 42,
+            "id_store": 2,
+            "jumlah_stok": 5
+        },
+        {
+            "id_inventory": 126,
+            "id_variant": 42,
+            "id_store": 3,
+            "jumlah_stok": 12
+        },
+        {
+            "id_inventory": 127,
+            "id_variant": 43,
+            "id_store": 1,
+            "jumlah_stok": 2
+        },
+        {
+            "id_inventory": 128,
+            "id_variant": 43,
+            "id_store": 2,
+            "jumlah_stok": 3
+        },
+        {
+            "id_inventory": 129,
+            "id_variant": 43,
+            "id_store": 3,
+            "jumlah_stok": 15
+        },
+        {
+            "id_inventory": 130,
+            "id_variant": 44,
+            "id_store": 1,
+            "jumlah_stok": 6
+        },
+        {
+            "id_inventory": 131,
+            "id_variant": 44,
+            "id_store": 2,
+            "jumlah_stok": 1
+        },
+        {
+            "id_inventory": 132,
+            "id_variant": 44,
+            "id_store": 3,
+            "jumlah_stok": 11
+        },
+        {
+            "id_inventory": 133,
+            "id_variant": 45,
+            "id_store": 1,
+            "jumlah_stok": 6
+        },
+        {
+            "id_inventory": 134,
+            "id_variant": 45,
+            "id_store": 2,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 135,
+            "id_variant": 45,
+            "id_store": 3,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 136,
+            "id_variant": 46,
+            "id_store": 1,
+            "jumlah_stok": 4
+        },
+        {
+            "id_inventory": 137,
+            "id_variant": 46,
+            "id_store": 2,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 138,
+            "id_variant": 46,
+            "id_store": 3,
+            "jumlah_stok": 9
+        },
+        {
+            "id_inventory": 175,
+            "id_variant": 59,
+            "id_store": 1,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 176,
+            "id_variant": 59,
+            "id_store": 2,
+            "jumlah_stok": 8
+        },
+        {
+            "id_inventory": 177,
+            "id_variant": 59,
+            "id_store": 3,
+            "jumlah_stok": 2
+        },
+        {
+            "id_inventory": 178,
+            "id_variant": 60,
+            "id_store": 1,
+            "jumlah_stok": 5
+        },
+        {
+            "id_inventory": 179,
+            "id_variant": 60,
+            "id_store": 2,
+            "jumlah_stok": 12
+        },
+        {
+            "id_inventory": 180,
+            "id_variant": 60,
+            "id_store": 3,
+            "jumlah_stok": 10
+        },
+        {
+            "id_inventory": 181,
+            "id_variant": 61,
+            "id_store": 1,
+            "jumlah_stok": 3
+        },
+        {
+            "id_inventory": 182,
+            "id_variant": 61,
+            "id_store": 2,
+            "jumlah_stok": 15
+        },
+        {
+            "id_inventory": 183,
+            "id_variant": 61,
+            "id_store": 3,
+            "jumlah_stok": 14
+        },
+        {
+            "id_inventory": 184,
+            "id_variant": 62,
+            "id_store": 1,
+            "jumlah_stok": 6
+        },
+        {
+            "id_inventory": 185,
+            "id_variant": 62,
+            "id_store": 2,
+            "jumlah_stok": 1
+        },
+        {
+            "id_inventory": 186,
+            "id_variant": 62,
+            "id_store": 3,
+            "jumlah_stok": 11
+        },
+        {
+            "id_inventory": 187,
+            "id_variant": 63,
+            "id_store": 1,
+            "jumlah_stok": 1
+        },
+        {
+            "id_inventory": 188,
+            "id_variant": 63,
+            "id_store": 2,
+            "jumlah_stok": 11
+        },
+        {
+            "id_inventory": 189,
+            "id_variant": 63,
+            "id_store": 3,
+            "jumlah_stok": 4
+        },
+        {
+            "id_inventory": 190,
+            "id_variant": 64,
+            "id_store": 1,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 191,
+            "id_variant": 64,
+            "id_store": 2,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 192,
+            "id_variant": 64,
+            "id_store": 3,
+            "jumlah_stok": 7
+        },
+        {
+            "id_inventory": 193,
+            "id_variant": 65,
+            "id_store": 1,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 194,
+            "id_variant": 65,
+            "id_store": 2,
+            "jumlah_stok": 9
+        },
+        {
+            "id_inventory": 195,
+            "id_variant": 65,
+            "id_store": 3,
+            "jumlah_stok": 2
+        },
+        {
+            "id_inventory": 196,
+            "id_variant": 66,
+            "id_store": 1,
+            "jumlah_stok": 3
+        },
+        {
+            "id_inventory": 197,
+            "id_variant": 66,
+            "id_store": 2,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 198,
+            "id_variant": 66,
+            "id_store": 3,
+            "jumlah_stok": 8
+        },
+        {
+            "id_inventory": 199,
+            "id_variant": 67,
+            "id_store": 1,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 200,
+            "id_variant": 67,
+            "id_store": 2,
+            "jumlah_stok": 8
+        },
+        {
+            "id_inventory": 201,
+            "id_variant": 67,
+            "id_store": 3,
+            "jumlah_stok": 5
+        },
+        {
+            "id_inventory": 202,
+            "id_variant": 68,
+            "id_store": 1,
+            "jumlah_stok": 8
+        },
+        {
+            "id_inventory": 203,
+            "id_variant": 68,
+            "id_store": 2,
+            "jumlah_stok": 2
+        },
+        {
+            "id_inventory": 204,
+            "id_variant": 68,
+            "id_store": 3,
+            "jumlah_stok": 3
+        },
+        {
+            "id_inventory": 205,
+            "id_variant": 69,
+            "id_store": 1,
+            "jumlah_stok": 12
+        },
+        {
+            "id_inventory": 206,
+            "id_variant": 69,
+            "id_store": 2,
+            "jumlah_stok": 10
+        },
+        {
+            "id_inventory": 207,
+            "id_variant": 69,
+            "id_store": 3,
+            "jumlah_stok": 6
+        },
+        {
+            "id_inventory": 208,
+            "id_variant": 70,
+            "id_store": 1,
+            "jumlah_stok": 15
+        },
+        {
+            "id_inventory": 209,
+            "id_variant": 70,
+            "id_store": 2,
+            "jumlah_stok": 14
+        },
+        {
+            "id_inventory": 210,
+            "id_variant": 70,
+            "id_store": 3,
+            "jumlah_stok": 6
+        },
+        {
+            "id_inventory": 211,
+            "id_variant": 71,
+            "id_store": 1,
+            "jumlah_stok": 14
+        },
+        {
+            "id_inventory": 212,
+            "id_variant": 71,
+            "id_store": 2,
+            "jumlah_stok": 6
+        },
+        {
+            "id_inventory": 213,
+            "id_variant": 71,
+            "id_store": 3,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 214,
+            "id_variant": 72,
+            "id_store": 1,
+            "jumlah_stok": 11
+        },
+        {
+            "id_inventory": 215,
+            "id_variant": 72,
+            "id_store": 2,
+            "jumlah_stok": 4
+        },
+        {
+            "id_inventory": 216,
+            "id_variant": 72,
+            "id_store": 3,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 217,
+            "id_variant": 73,
+            "id_store": 1,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 218,
+            "id_variant": 73,
+            "id_store": 2,
+            "jumlah_stok": 7
+        },
+        {
+            "id_inventory": 219,
+            "id_variant": 73,
+            "id_store": 3,
+            "jumlah_stok": 3
+        },
+        {
+            "id_inventory": 220,
+            "id_variant": 74,
+            "id_store": 1,
+            "jumlah_stok": 9
+        },
+        {
+            "id_inventory": 221,
+            "id_variant": 74,
+            "id_store": 2,
+            "jumlah_stok": 2
+        },
+        {
+            "id_inventory": 222,
+            "id_variant": 74,
+            "id_store": 3,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 223,
+            "id_variant": 75,
+            "id_store": 1,
+            "jumlah_stok": 7
+        },
+        {
+            "id_inventory": 224,
+            "id_variant": 75,
+            "id_store": 2,
+            "jumlah_stok": 3
+        },
+        {
+            "id_inventory": 225,
+            "id_variant": 75,
+            "id_store": 3,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 226,
+            "id_variant": 76,
+            "id_store": 1,
+            "jumlah_stok": 2
+        },
+        {
+            "id_inventory": 227,
+            "id_variant": 76,
+            "id_store": 2,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 228,
+            "id_variant": 76,
+            "id_store": 3,
+            "jumlah_stok": 8
+        },
+        {
+            "id_inventory": 229,
+            "id_variant": 77,
+            "id_store": 1,
+            "jumlah_stok": 8
+        },
+        {
+            "id_inventory": 230,
+            "id_variant": 77,
+            "id_store": 2,
+            "jumlah_stok": 5
+        },
+        {
+            "id_inventory": 231,
+            "id_variant": 77,
+            "id_store": 3,
+            "jumlah_stok": 12
+        },
+        {
+            "id_inventory": 232,
+            "id_variant": 78,
+            "id_store": 1,
+            "jumlah_stok": 2
+        },
+        {
+            "id_inventory": 233,
+            "id_variant": 78,
+            "id_store": 2,
+            "jumlah_stok": 3
+        },
+        {
+            "id_inventory": 234,
+            "id_variant": 78,
+            "id_store": 3,
+            "jumlah_stok": 15
+        },
+        {
+            "id_inventory": 235,
+            "id_variant": 79,
+            "id_store": 1,
+            "jumlah_stok": 3
+        },
+        {
+            "id_inventory": 236,
+            "id_variant": 79,
+            "id_store": 2,
+            "jumlah_stok": 15
+        },
+        {
+            "id_inventory": 237,
+            "id_variant": 79,
+            "id_store": 3,
+            "jumlah_stok": 14
+        },
+        {
+            "id_inventory": 238,
+            "id_variant": 80,
+            "id_store": 1,
+            "jumlah_stok": 6
+        },
+        {
+            "id_inventory": 239,
+            "id_variant": 80,
+            "id_store": 2,
+            "jumlah_stok": 1
+        },
+        {
+            "id_inventory": 240,
+            "id_variant": 80,
+            "id_store": 3,
+            "jumlah_stok": 11
+        },
+        {
+            "id_inventory": 241,
+            "id_variant": 81,
+            "id_store": 1,
+            "jumlah_stok": 6
+        },
+        {
+            "id_inventory": 242,
+            "id_variant": 81,
+            "id_store": 2,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 243,
+            "id_variant": 81,
+            "id_store": 3,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 244,
+            "id_variant": 82,
+            "id_store": 1,
+            "jumlah_stok": 4
+        },
+        {
+            "id_inventory": 245,
+            "id_variant": 82,
+            "id_store": 2,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 246,
+            "id_variant": 82,
+            "id_store": 3,
+            "jumlah_stok": 9
+        },
+        {
+            "id_inventory": 247,
+            "id_variant": 83,
+            "id_store": 1,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 248,
+            "id_variant": 83,
+            "id_store": 2,
+            "jumlah_stok": 9
+        },
+        {
+            "id_inventory": 249,
+            "id_variant": 83,
+            "id_store": 3,
+            "jumlah_stok": 2
+        },
+        {
+            "id_inventory": 250,
+            "id_variant": 84,
+            "id_store": 1,
+            "jumlah_stok": 3
+        },
+        {
+            "id_inventory": 251,
+            "id_variant": 84,
+            "id_store": 2,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 252,
+            "id_variant": 84,
+            "id_store": 3,
+            "jumlah_stok": 8
+        },
+        {
+            "id_inventory": 253,
+            "id_variant": 85,
+            "id_store": 1,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 254,
+            "id_variant": 85,
+            "id_store": 2,
+            "jumlah_stok": 8
+        },
+        {
+            "id_inventory": 255,
+            "id_variant": 85,
+            "id_store": 3,
+            "jumlah_stok": 2
+        },
+        {
+            "id_inventory": 256,
+            "id_variant": 86,
+            "id_store": 1,
+            "jumlah_stok": 5
+        },
+        {
+            "id_inventory": 257,
+            "id_variant": 86,
+            "id_store": 2,
+            "jumlah_stok": 12
+        },
+        {
+            "id_inventory": 258,
+            "id_variant": 86,
+            "id_store": 3,
+            "jumlah_stok": 10
+        },
+        {
+            "id_inventory": 346,
+            "id_variant": 116,
+            "id_store": 1,
+            "jumlah_stok": 7
+        },
+        {
+            "id_inventory": 347,
+            "id_variant": 116,
+            "id_store": 2,
+            "jumlah_stok": 3
+        },
+        {
+            "id_inventory": 348,
+            "id_variant": 116,
+            "id_store": 3,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 349,
+            "id_variant": 117,
+            "id_store": 1,
+            "jumlah_stok": 10
+        },
+        {
+            "id_inventory": 350,
+            "id_variant": 117,
+            "id_store": 2,
+            "jumlah_stok": 4
+        },
+        {
+            "id_inventory": 351,
+            "id_variant": 117,
+            "id_store": 3,
+            "jumlah_stok": 6
+        },
+        {
+            "id_inventory": 352,
+            "id_variant": 118,
+            "id_store": 1,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 353,
+            "id_variant": 118,
+            "id_store": 2,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 354,
+            "id_variant": 118,
+            "id_store": 3,
+            "jumlah_stok": 2
+        },
+        {
+            "id_inventory": 355,
+            "id_variant": 119,
+            "id_store": 1,
+            "jumlah_stok": 6
+        },
+        {
+            "id_inventory": 356,
+            "id_variant": 119,
+            "id_store": 2,
+            "jumlah_stok": 1
+        },
+        {
+            "id_inventory": 357,
+            "id_variant": 119,
+            "id_store": 3,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 358,
+            "id_variant": 120,
+            "id_store": 1,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 359,
+            "id_variant": 120,
+            "id_store": 2,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 360,
+            "id_variant": 120,
+            "id_store": 3,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 361,
+            "id_variant": 121,
+            "id_store": 1,
+            "jumlah_stok": 5
+        },
+        {
+            "id_inventory": 362,
+            "id_variant": 121,
+            "id_store": 2,
+            "jumlah_stok": 8
+        },
+        {
+            "id_inventory": 363,
+            "id_variant": 121,
+            "id_store": 3,
+            "jumlah_stok": 3
+        },
+        {
+            "id_inventory": 364,
+            "id_variant": 122,
+            "id_store": 1,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 365,
+            "id_variant": 122,
+            "id_store": 2,
+            "jumlah_stok": 4
+        },
+        {
+            "id_inventory": 366,
+            "id_variant": 122,
+            "id_store": 3,
+            "jumlah_stok": 1
+        },
+        {
+            "id_inventory": 367,
+            "id_variant": 123,
+            "id_store": 1,
+            "jumlah_stok": 2
+        },
+        {
+            "id_inventory": 368,
+            "id_variant": 123,
+            "id_store": 2,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 369,
+            "id_variant": 123,
+            "id_store": 3,
+            "jumlah_stok": 6
+        },
+        {
+            "id_inventory": 370,
+            "id_variant": 124,
+            "id_store": 1,
+            "jumlah_stok": 9
+        },
+        {
+            "id_inventory": 371,
+            "id_variant": 124,
+            "id_store": 2,
+            "jumlah_stok": 2
+        },
+        {
+            "id_inventory": 372,
+            "id_variant": 124,
+            "id_store": 3,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 373,
+            "id_variant": 125,
+            "id_store": 1,
+            "jumlah_stok": 4
+        },
+        {
+            "id_inventory": 374,
+            "id_variant": 125,
+            "id_store": 2,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 375,
+            "id_variant": 125,
+            "id_store": 3,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 376,
+            "id_variant": 126,
+            "id_store": 1,
+            "jumlah_stok": 7
+        },
+        {
+            "id_inventory": 377,
+            "id_variant": 126,
+            "id_store": 2,
+            "jumlah_stok": 5
+        },
+        {
+            "id_inventory": 378,
+            "id_variant": 126,
+            "id_store": 3,
+            "jumlah_stok": 3
+        },
+        {
+            "id_inventory": 379,
+            "id_variant": 127,
+            "id_store": 1,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 380,
+            "id_variant": 127,
+            "id_store": 2,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 381,
+            "id_variant": 127,
+            "id_store": 3,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 643,
+            "id_variant": 215,
+            "id_store": 1,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 644,
+            "id_variant": 215,
+            "id_store": 2,
+            "jumlah_stok": 9
+        },
+        {
+            "id_inventory": 645,
+            "id_variant": 215,
+            "id_store": 3,
+            "jumlah_stok": 2
+        },
+        {
+            "id_inventory": 646,
+            "id_variant": 216,
+            "id_store": 1,
+            "jumlah_stok": 12
+        },
+        {
+            "id_inventory": 647,
+            "id_variant": 216,
+            "id_store": 2,
+            "jumlah_stok": 10
+        },
+        {
+            "id_inventory": 648,
+            "id_variant": 216,
+            "id_store": 3,
+            "jumlah_stok": 6
+        },
+        {
+            "id_inventory": 649,
+            "id_variant": 217,
+            "id_store": 1,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 650,
+            "id_variant": 217,
+            "id_store": 2,
+            "jumlah_stok": 7
+        },
+        {
+            "id_inventory": 651,
+            "id_variant": 217,
+            "id_store": 3,
+            "jumlah_stok": 3
+        },
+        {
+            "id_inventory": 658,
+            "id_variant": 220,
+            "id_store": 1,
+            "jumlah_stok": 8
+        },
+        {
+            "id_inventory": 659,
+            "id_variant": 220,
+            "id_store": 2,
+            "jumlah_stok": 2
+        },
+        {
+            "id_inventory": 660,
+            "id_variant": 220,
+            "id_store": 3,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 661,
+            "id_variant": 221,
+            "id_store": 1,
+            "jumlah_stok": 5
+        },
+        {
+            "id_inventory": 662,
+            "id_variant": 221,
+            "id_store": 2,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 663,
+            "id_variant": 221,
+            "id_store": 3,
+            "jumlah_stok": 7
+        },
+        {
+            "id_inventory": 664,
+            "id_variant": 222,
+            "id_store": 1,
+            "jumlah_stok": 1
+        },
+        {
+            "id_inventory": 665,
+            "id_variant": 222,
+            "id_store": 2,
+            "jumlah_stok": 0
+        },
+        {
+            "id_inventory": 666,
+            "id_variant": 222,
+            "id_store": 3,
+            "jumlah_stok": 3
+        }
+    ]
+}

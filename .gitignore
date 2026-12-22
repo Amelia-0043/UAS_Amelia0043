@@ -1,10 +1,19 @@
-# Konfigurasi lokal berisi API key
-config.php
-.env
+# Dependensi & hasil build Next.js
+node_modules/
+.next/
+out/
 
-# File upload admin (kecuali penanda folder)
-uploads/products/*
-!uploads/products/.gitkeep
+# Environment & konfigurasi lokal (berisi API key / token rahasia)
+.env
+.env*.local
+config.php
+
+# Database lokal untuk pengembangan (mode file)
+local.db
+local.db-*
+*.db
+*.db-shm
+*.db-wal
 
 # Tooling AI assistant lokal (tidak diperlukan untuk menjalankan website)
 .opencode/
