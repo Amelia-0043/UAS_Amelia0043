@@ -1,0 +1,19 @@
+# Konfigurasi lokal berisi API key
+config.php
+.env
+
+# File upload admin (kecuali penanda folder)
+uploads/products/*
+!uploads/products/.gitkeep
+
+# Tooling AI assistant lokal (tidak diperlukan untuk menjalankan website)
+.opencode/
+.agents/
+skills-lock.json
+
+# File sementara / editor / OS
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

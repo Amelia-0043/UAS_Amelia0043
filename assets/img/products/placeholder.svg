@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" role="img" aria-label="Gambar produk belum tersedia">
+  <rect width="600" height="750" fill="#F1EFEA"/>
+  <circle cx="300" cy="355" r="180" fill="#E2DCD2"/>
+  <g fill="none" stroke="#6F6A62" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="185" y="245" width="230" height="200" rx="24"/>
+    <circle cx="245" cy="305" r="18"/>
+    <path d="M195 424 L275 345 L330 394 L366 360 L412 408"/>
+  </g>
+  <text x="300" y="520" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" fill="#5B564F">Gambar belum tersedia</text>
+  <text x="300" y="554" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#79736A">Silakan unggah gambar produk melalui halaman admin.</text>
+</svg>
